@@ -241,26 +241,6 @@ const OrderDetailModal = ({ open, onClose, order }) => {
                 {order.payment_method ?? "—"}
               </div>
             </div>
-            <div>
-              <div
-                style={{
-                  fontSize: 10,
-                  fontWeight: 700,
-                  color: "#9ca3af",
-                  textTransform: "uppercase",
-                  letterSpacing: "0.7px",
-                  marginBottom: 6,
-                }}
-              >
-                Payment Status
-              </div>
-              <Tag
-                color={paymentColor[order.payment_status] ?? "default"}
-                style={{ borderRadius: 6 }}
-              >
-                {order.payment_status ?? "—"}
-              </Tag>
-            </div>
             {order.notes && (
               <div>
                 <div
@@ -314,7 +294,7 @@ const OrderDetailModal = ({ open, onClose, order }) => {
             >
               <span>Product</span>
               <span style={{ textAlign: "center" }}>Qty</span>
-              <span style={{ textAlign: "right" }}>—</span>
+              <span style={{ textAlign: "right" }}>Index</span>
             </div>
 
             {/* Items */}
@@ -368,7 +348,7 @@ const OrderDetailModal = ({ open, onClose, order }) => {
                 <div
                   style={{ textAlign: "right", fontSize: 12, color: "#9ca3af" }}
                 >
-                  —
+                  {idx + 1}
                 </div>
               </div>
             ))}

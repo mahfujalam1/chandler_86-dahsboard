@@ -224,9 +224,6 @@ export const ordersColumns = (onAccept, onDecline) => [
         <span className="text-xs uppercase font-medium text-gray-600">
           {record.payment_method ?? "—"}
         </span>
-        <Tag color={paymentColor[record.payment_status] ?? "default"}>
-          {record.payment_status ?? "—"}
-        </Tag>
       </div>
     ),
   },

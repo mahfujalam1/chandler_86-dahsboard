@@ -11,7 +11,7 @@ const OrdersTable = () => {
   const [activeTab, setActiveTab] = useState("all");
   const [page, setPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState("");
-  const limit = 6;
+  const limit = 999999;
 
   const { data: res, isLoading } = useGetAllOrdersQuery({
     page,
