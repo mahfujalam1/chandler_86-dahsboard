@@ -6,7 +6,7 @@ const ReusableTable = ({
   columns = [],
   data = [],
   showSearch = true,
-  isLoading,
+  loading,
   showPagination = true,
   pageSize,
   total, // server-side total count
@@ -107,7 +107,7 @@ const ReusableTable = ({
           columns={columns}
           dataSource={paginatedData}
           rowKey={rowKey}
-          isLoading={isLoading}
+          loading={loading}
           pagination={true}
           onRow={onRow}
           className="custom-ant-table"
