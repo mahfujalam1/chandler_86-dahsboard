@@ -21,7 +21,6 @@ const OrdersTable = () => {
 
   const allOrders = res?.data?.orders ?? res?.data ?? [];
   const total = res?.data?.total ?? res?.total ?? 0;
-  console.log(allOrders)
 
   const [updateOrderStatus, { isLoading: updating }] =
     useUpdateOrderStatusMutation();
